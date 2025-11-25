@@ -70,7 +70,7 @@ Architecture: Simple Procedural Script
 
 Pseudocode Code:
 
-=> START
+START
 
 IMPORT random module
 
@@ -91,7 +91,7 @@ LOOP forever:
     IF user types "No":
         EXIT loop
 
-END PROGRAM <=
+END PROGRAM
 
 
 
